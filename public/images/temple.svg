@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="skyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1A0607" />
+      <stop offset="60%" stop-color="#3B0709" />
+      <stop offset="100%" stop-color="#D4900A" />
+    </linearGradient>
+    <linearGradient id="templeGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#B45309" />
+      <stop offset="50%" stop-color="#FEF08A" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+    <linearGradient id="riverGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#78350F" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#1A0607" />
+    </linearGradient>
+    <filter id="templeGlow" x="-10%" y="-10%" width="120%" height="120%">
+      <feGaussianBlur stdDeviation="8" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Sky -->
+  <rect width="800" height="600" fill="url(#skyGrad)" />
+
+  <!-- Divine Sun/Aura behind Temple -->
+  <circle cx="400" cy="220" r="140" fill="#FDE047" opacity="0.25" filter="url(#templeGlow)" />
+
+  <!-- Temple Shikhara (Main Spire) -->
+  <g transform="translate(400, 100)" filter="url(#templeGlow)">
+    <!-- Kalash & Sacred Flag (Dhwaja) -->
+    <path d="M 0 0 L 0 -45 L 35 -30 L 0 -15 Z" fill="#DC2626" />
+    <circle cx="0" cy="-5" r="9" fill="url(#templeGold)" />
+    <!-- Main Shikhara tiered steps -->
+    <path d="M -20 10 L 0 -10 L 20 10 Z" fill="url(#templeGold)" />
+    <path d="M -45 50 L -20 10 L 20 10 L 45 50 Z" fill="url(#templeGold)" stroke="#D4900A" />
+    <path d="M -75 110 L -45 50 L 45 50 L 75 110 Z" fill="url(#templeGold)" stroke="#B45309" />
+    <path d="M -110 180 L -75 110 L 75 110 L 110 180 Z" fill="url(#templeGold)" stroke="#78350F" />
+  </g>
+
+  <!-- Flanking Sub-Spire Shikharas (Trishakti Sanctum) -->
+  <g transform="translate(240, 200)">
+    <path d="M 0 -25 L 18 -15 L 0 -5 Z" fill="#DC2626" />
+    <path d="M -40 80 L 0 0 L 40 80 Z" fill="url(#templeGold)" opacity="0.9" />
+  </g>
+  <g transform="translate(560, 200)">
+    <path d="M 0 -25 L 18 -15 L 0 -5 Z" fill="#DC2626" />
+    <path d="M -40 80 L 0 0 L 40 80 Z" fill="url(#templeGold)" opacity="0.9" />
+  </g>
+
+  <!-- Temple Sanctum Base & Mandap -->
+  <rect x="120" y="280" width="560" height="150" fill="#2B0709" stroke="#E5A910" stroke-width="3" />
+  <!-- Carved Pillars -->
+  <g fill="url(#templeGold)">
+    <rect x="150" y="300" width="22" height="130" />
+    <rect x="230" y="300" width="22" height="130" />
+    <rect x="310" y="300" width="22" height="130" />
+    <rect x="390" y="300" width="22" height="130" />
+    <rect x="470" y="300" width="22" height="130" />
+    <rect x="550" y="300" width="22" height="130" />
+    <rect x="630" y="300" width="22" height="130" />
+  </g>
+
+  <!-- Sacred Sanctum Doorway (Garbhagriha entrance with warm glow) -->
+  <path d="M 360 430 L 360 330 C 360 310, 440 310, 440 330 L 440 430 Z" fill="#FFFBEB" filter="url(#templeGlow)" opacity="0.9" />
+  <circle cx="400" cy="370" r="16" fill="#F59E0B" filter="url(#templeGlow)" />
+
+  <!-- Ghat Steps (Riverfront Ghats) -->
+  <path d="M 0 430 L 800 430 L 800 500 L 0 500 Z" fill="#3B0709" />
+  <line x1="0" y1="450" x2="800" y2="450" stroke="#B45309" stroke-width="4" />
+  <line x1="0" y1="475" x2="800" y2="475" stroke="#78350F" stroke-width="4" />
+
+  <!-- Lakhundar River Surface -->
+  <rect x="0" y="500" width="800" height="100" fill="url(#riverGrad)" />
+  <path d="M 0 530 Q 200 520 400 535 T 800 530" fill="none" stroke="#FDE047" stroke-width="1.5" opacity="0.4" />
+  <path d="M 0 560 Q 200 550 400 565 T 800 560" fill="none" stroke="#E5A910" stroke-width="1" opacity="0.3" />
+
+  <text x="400" y="480" font-family="'Cinzel', serif" font-size="18" fill="#FEF08A" text-anchor="middle" letter-spacing="2">
+    लखुंदर नदी तट • नलखेड़ा सिद्धपीठ
+  </text>
+</svg>

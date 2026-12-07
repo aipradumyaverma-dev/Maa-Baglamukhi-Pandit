@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <radialGradient id="thaliGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="0.3" />
+      <stop offset="60%" stop-color="#E5A910" stop-opacity="0.1" />
+      <stop offset="100%" stop-color="#120304" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="brassThali" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="35%" stop-color="#E5A910" />
+      <stop offset="70%" stop-color="#B45309" />
+      <stop offset="100%" stop-color="#78350F" />
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="#150405" />
+  <circle cx="400" cy="300" r="280" fill="url(#thaliGlow)" />
+
+  <!-- Sacred Pooja Thali (Brass Plate) -->
+  <g transform="translate(400, 310)">
+    <!-- Outer Rim -->
+    <circle r="220" fill="url(#brassThali)" stroke="#FEF08A" stroke-width="4" />
+    <!-- Decorative Engraved Border -->
+    <circle r="198" fill="none" stroke="#78350F" stroke-width="3" stroke-dasharray="10 8" />
+    <!-- Inner Base -->
+    <circle r="185" fill="#450A0A" />
+
+    <!-- Center Swastik / Yantra Pattern in Sindoor -->
+    <g stroke="#DC2626" stroke-width="8" stroke-linecap="round">
+      <line x1="0" y1="-50" x2="0" y2="50" />
+      <line x1="-50" y1="0" x2="50" y2="0" />
+      <line x1="0" y1="-50" x2="35" y2="-50" />
+      <line x1="50" y1="0" x2="50" y2="35" />
+      <line x1="0" y1="50" x2="-35" y2="50" />
+      <line x1="-50" y1="0" x2="-50" y2="-35" />
+      <circle cx="-25" cy="-25" r="4" fill="#DC2626" stroke="none" />
+      <circle cx="25" cy="-25" r="4" fill="#DC2626" stroke="none" />
+      <circle cx="25" cy="25" r="4" fill="#DC2626" stroke="none" />
+      <circle cx="-25" cy="25" r="4" fill="#DC2626" stroke="none" />
+    </g>
+
+    <!-- Brass Diya in Thali -->
+    <g transform="translate(0, -90)">
+      <ellipse cx="0" cy="10" rx="25" ry="8" fill="url(#brassThali)" />
+      <!-- Flame -->
+      <path d="M 0 -25 C 10 -15, 8 0, 0 8 C -8 0, -10 -15, 0 -25 Z" fill="#F59E0B" />
+      <path d="M 0 -18 C 5 -10, 4 0, 0 5 C -4 0, -5 -10, 0 -18 Z" fill="#FEF08A" />
+    </g>
+
+    <!-- Bowls: Haldi (Turmeric) & Kumkum -->
+    <g transform="translate(-100, 20)">
+      <circle r="30" fill="url(#brassThali)" />
+      <circle r="24" fill="#EAB308" /> <!-- Haldi -->
+    </g>
+    <g transform="translate(100, 20)">
+      <circle r="30" fill="url(#brassThali)" />
+      <circle r="24" fill="#B91C1C" /> <!-- Kumkum -->
+    </g>
+
+    <!-- Sacred Conch (Shankh) & Bell (Ghanti) -->
+    <g transform="translate(-60, 110)">
+      <path d="M -25 0 Q 0 -20 25 0 Q 20 25 0 20 Z" fill="#F8F3E6" stroke="#D4900A" stroke-width="2" />
+    </g>
+    <g transform="translate(60, 110)">
+      <circle r="18" fill="url(#brassThali)" />
+      <line x1="0" y1="0" x2="0" y2="-25" stroke="url(#brassThali)" stroke-width="4" stroke-linecap="round" />
+    </g>
+  </g>
+
+  <!-- Marigold Flower Garland around Thali -->
+  <g fill="#F59E0B" stroke="#D97706">
+    <circle cx="160" cy="300" r="16" />
+    <circle cx="190" cy="210" r="16" />
+    <circle cx="260" cy="140" r="16" />
+    <circle cx="350" cy="95" r="16" />
+    <circle cx="450" cy="95" r="16" />
+    <circle cx="540" cy="140" r="16" />
+    <circle cx="610" cy="210" r="16" />
+    <circle cx="640" cy="300" r="16" />
+    <circle cx="620" cy="390" r="16" />
+    <circle cx="560" cy="470" r="16" />
+    <circle cx="460" cy="515" r="16" />
+    <circle cx="340" cy="515" r="16" />
+    <circle cx="240" cy="470" r="16" />
+    <circle cx="180" cy="390" r="16" />
+  </g>
+
+  <text x="400" y="565" font-family="'Cinzel', serif" font-size="22" font-weight="bold" fill="#FEF08A" text-anchor="middle" letter-spacing="3">
+    माँ पीताम्बरा षोडशोपचार पूजन
+  </text>
+</svg>

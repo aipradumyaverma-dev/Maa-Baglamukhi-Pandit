@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <radialGradient id="fireGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FEF08A" stop-opacity="1" />
+      <stop offset="30%" stop-color="#F59E0B" stop-opacity="0.9" />
+      <stop offset="65%" stop-color="#DC2626" stop-opacity="0.75" />
+      <stop offset="100%" stop-color="#120304" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="kundBronze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="50%" stop-color="#78350F" />
+      <stop offset="100%" stop-color="#451A03" />
+    </linearGradient>
+    <filter id="flameBlur" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="600" fill="#140405" />
+
+  <!-- Sanctum Havan Shala Ambient Radiance -->
+  <circle cx="400" cy="310" r="280" fill="url(#fireGlow)" />
+
+  <!-- Multi-Tiered Vedic Havan Kund (मेखलाएं / Steps) -->
+  <g transform="translate(400, 420)">
+    <!-- Base Platform (Lowest Mekhala) -->
+    <polygon points="-240,80 240,80 180,40 -180,40" fill="url(#kundBronze)" stroke="#E5A910" stroke-width="2" />
+    <!-- Middle Step -->
+    <polygon points="-190,40 190,40 140,0 -140,0" fill="#92400E" stroke="#FDE047" stroke-width="2" />
+    <!-- Top Step / Kund Rim -->
+    <polygon points="-150,0 150,0 110,-35 -110,-35" fill="#78350F" stroke="#FEF08A" stroke-width="3" />
+    <!-- Interior Fire Pit -->
+    <polygon points="-110,-35 110,-35 80,-65 -80,-65" fill="#450A0A" />
+  </g>
+
+  <!-- Sacred Agni (Flames of Havan) -->
+  <g transform="translate(400, 320)" filter="url(#flameBlur)">
+    <!-- Main Outer Flame -->
+    <path d="M 0 -180 Q 80 -80 70 40 Q 0 80 -70 40 Q -80 -80 0 -180 Z" fill="#DC2626" opacity="0.9" />
+    <!-- Mid Golden Flame -->
+    <path d="M 0 -150 Q 55 -60 45 40 Q 0 65 -45 40 Q -55 -60 0 -150 Z" fill="#F59E0B" opacity="0.95" />
+    <!-- Inner Radiant Core Flame -->
+    <path d="M 0 -110 Q 30 -40 25 35 Q 0 50 -25 35 Q -30 -40 0 -110 Z" fill="#FEF08A" />
+    <!-- Tendril sparks -->
+    <path d="M -30 -100 Q -60 -150 -10 -210 Q -40 -170 -20 -110 Z" fill="#FDE047" />
+    <path d="M 30 -100 Q 60 -150 15 -220 Q 40 -170 20 -110 Z" fill="#FDE047" />
+  </g>
+
+  <!-- Sacred Offerings around Kund: Kalash, Haldi, Flowers -->
+  <g transform="translate(180, 480)">
+    <circle cx="0" cy="0" r="22" fill="#D4900A" stroke="#FEF08A" stroke-width="2" />
+    <path d="M -15 -18 L 15 -18 L 0 -36 Z" fill="#15803D" />
+    <circle cx="0" cy="-22" r="10" fill="#78350F" />
+  </g>
+  <g transform="translate(620, 480)">
+    <circle cx="0" cy="0" r="22" fill="#D4900A" stroke="#FEF08A" stroke-width="2" />
+    <path d="M -15 -18 L 15 -18 L 0 -36 Z" fill="#15803D" />
+    <circle cx="0" cy="-22" r="10" fill="#78350F" />
+  </g>
+
+  <!-- Golden Floating Sparks -->
+  <circle cx="360" cy="140" r="3" fill="#FEF08A" filter="url(#flameBlur)" />
+  <circle cx="430" cy="110" r="4" fill="#FDE047" filter="url(#flameBlur)" />
+  <circle cx="390" cy="80" r="2.5" fill="#FFFBEB" filter="url(#flameBlur)" />
+  <circle cx="460" cy="150" r="3" fill="#F59E0B" filter="url(#flameBlur)" />
+
+  <text x="400" y="550" font-family="'Cinzel', serif" font-size="22" font-weight="bold" fill="#FEF08A" text-anchor="middle" letter-spacing="3">
+    माँ बगलामुखी पावन हवन अनुष्ठान
+  </text>
+  <text x="400" y="580" font-family="sans-serif" font-size="13" fill="#E5A910" text-anchor="middle">
+    वैदिक मंत्रोच्चार • पीली सरसों एवं हविष्यान्न आहुति
+  </text>
+</svg>

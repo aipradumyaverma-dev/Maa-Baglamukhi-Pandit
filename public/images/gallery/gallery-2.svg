@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" width="100%" height="100%">
+  <defs>
+    <linearGradient id="g2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2B0709" />
+      <stop offset="60%" stop-color="#78350F" />
+      <stop offset="100%" stop-color="#D4900A" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#g2)" />
+  <g transform="translate(300, 160)">
+    <polygon points="-120,140 120,140 0,-40" fill="#E5A910" stroke="#FEF08A" stroke-width="3" />
+    <circle cx="0" cy="-45" r="8" fill="#DC2626" />
+    <path d="M 0 -45 L 20 -35 L 0 -25 Z" fill="#DC2626" />
+  </g>
+  <rect x="100" y="300" width="400" height="40" fill="#1A0607" stroke="#FEF08A" />
+  <text x="300" y="390" font-family="'Cinzel', serif" font-size="20" fill="#FEF08A" text-anchor="middle">
+    भव्य शिखर एवं गर्भगृह प्रांगण
+  </text>
+  <text x="300" y="420" font-family="sans-serif" font-size="12" fill="#E5A910" text-anchor="middle" opacity="0.8">
+    माँ बगलामुखी मंदिर • नलखेड़ा
+  </text>
+</svg>
